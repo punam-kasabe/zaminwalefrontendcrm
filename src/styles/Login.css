@@ -1,0 +1,172 @@
+/* ================= RESET LAYOUT EFFECTS ================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* 🔴 FORCE HIDE SIDEBAR & LAYOUT ON LOGIN PAGE */
+.sidebar,
+.sidebar-container,
+.app-sidebar,
+.layout-sidebar {
+    display: none !important;
+}
+
+.main-content,
+.page-content,
+.content,
+.app-content {
+    margin-left: 0 !important;
+    width: 100vw !important;
+    padding-left: 0 !important;
+}
+
+/* ================= LOGIN PAGE ================= */
+
+/* Full page login container */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100vw;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+    padding: 0 10px;
+    margin: 0;
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+
+    /* 🎄 Christmas/New Year background */
+    background: linear-gradient(180deg, #0b3d91, #001f54);
+}
+
+/* ================= LOGIN BOX ================= */
+.login-box {
+    background: rgba(255, 255, 255, 0.96);
+    padding: 45px 35px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+    position: relative;
+    z-index: 2;
+}
+
+/* 🎅 Santa animation */
+.login-box::before {
+    content: "🎅";
+    position: absolute;
+    top: -55px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 72px;
+    animation: santaBounce 2s ease-in-out infinite;
+}
+
+@keyframes santaBounce {
+    0%, 100% { transform: translate(-50%, 0); }
+    50% { transform: translate(-50%, -14px); }
+}
+
+/* Logo */
+.login-logo img {
+    width: 80px;
+    margin-bottom: 12px;
+}
+
+/* Title */
+.login-box h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #c62828;
+}
+
+/* Form */
+.login-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Inputs */
+.login-box input {
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.login-box input:focus {
+    outline: none;
+    border-color: #c62828;
+    box-shadow: 0 0 8px rgba(198, 40, 40, 0.35);
+}
+
+/* 🎄 Login Button */
+.login-box button {
+    padding: 13px;
+    background: linear-gradient(135deg, #c62828, #2e7d32);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 🎄 moving tree animation */
+.login-box button::after {
+    content: "🎄";
+    position: absolute;
+    top: 50%;
+    left: -25px;
+    transform: translateY(-50%);
+    animation: treeMove 2.5s linear infinite;
+}
+
+@keyframes treeMove {
+    0% { left: -25px; }
+    100% { left: 110%; }
+}
+
+.login-box button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+/* Footer */
+.login-footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #555;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+    .login-box {
+        padding: 35px 22px;
+    }
+
+    .login-box::before {
+        font-size: 60px;
+        top: -45px;
+    }
+}

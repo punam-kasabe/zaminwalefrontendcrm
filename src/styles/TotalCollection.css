@@ -1,0 +1,179 @@
+/* ================= MAIN CONTAINER ================= */
+.fy-revenue-container {
+  padding: 20px;
+  background: #f5f7fb;
+  min-height: 100vh;
+  margin-left:140px;
+}
+
+/* ================= TITLES ================= */
+.page-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ================= CARDS ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.card {
+  padding: 16px;
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h4 {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Card Colors */
+.card.blue {
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+}
+
+.card.green {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+}
+
+.card.red {
+  background: linear-gradient(135deg, #f44336, #c62828);
+}
+
+.card.purple {
+  background: linear-gradient(135deg, #9c27b0, #6a1b9a);
+}
+
+.card.orange {
+  background: linear-gradient(135deg, #ff9800, #ef6c00);
+}
+
+/* ================= MONTH PICKER ================= */
+.month-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.month-picker label {
+  font-weight: 500;
+}
+
+.month-picker input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ================= SUMMARY HEADER ================= */
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.summary-header select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* ================= TABLE ================= */
+.revenue-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.revenue-table th,
+.revenue-table td {
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 14px;
+
+}
+
+.revenue-table thead {
+  background: #1976d2;
+  color: #fff;
+}
+
+.revenue-table tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.revenue-table tbody tr:hover {
+  background: #e3f2fd;
+}
+
+/* ================= PAGINATION ================= */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0 40px;
+}
+
+.pagination button {
+  padding: 6px 16px;
+  border: none;
+  background: #1976d2;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pagination button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.page-info {
+  font-weight: 500;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .summary-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .month-picker {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .revenue-table th,
+  .revenue-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}

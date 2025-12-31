@@ -1,0 +1,169 @@
+
+.total-received-container {
+  padding: 22px 26px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 140px;
+}
+
+.total-received-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+/* ================= TOTAL BOX ================= */
+.total-box {
+  background:#ffffff;
+  color: #fff;
+  padding: 18px 24px;
+  border-radius: 10px;
+  width: 260px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.total-box h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+.total-amount {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ================= FILTER BAR ================= */
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  margin-bottom: 16px;
+}
+
+.filter-container input,
+.filter-container select {
+  height: 38px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ================= BUTTONS ================= */
+.filter-container button {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 6px;
+  border: none;
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.filter-container button:hover {
+  background: #1e40af;
+  transform: translateY(-1px);
+}
+
+.filter-container button:active {
+  transform: scale(0.97);
+}
+
+/* ================= TABLE ================= */
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.report-table thead {
+  background: #1e293b;
+}
+
+.report-table th {
+  padding: 12px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: left;
+  white-space: nowrap;
+  background: linear-gradient(#2b5f85, #2465cf);
+}
+
+.report-table td {
+  padding: 10px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.report-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.report-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.report-table .right {
+  text-align: right;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ================= NO DATA ================= */
+.report-table tbody td[colspan] {
+  padding: 16px;
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .total-received-container {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .total-box {
+    width: 100%;
+  }
+
+  .filter-container {
+    gap: 8px;
+  }
+
+  .filter-container input,
+  .filter-container select,
+  .filter-container button {
+    width: 100%;
+  }
+
+  .report-table {
+    font-size: 13px;
+  }
+}
